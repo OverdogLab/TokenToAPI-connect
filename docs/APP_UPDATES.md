@@ -12,11 +12,11 @@ New builds use
 The signed v0.2.3 packages were first built with the previous update endpoint and
 are published unchanged under OverdogLab. Those installed copies still check the
 [legacy release channel](https://github.com/TokenToAPI/TokenToAPI-connect/releases/latest).
-Keep both channels current until the gateway download resolver and the installed
-update base have moved. For the next version, publish the same signed packages
-and a complete latest.json under both repositories so legacy installs can receive
-a build pointing to OverdogLab. Verify both updater endpoints before marking
-that release Latest.
+Connect v0.2.4 is published in both channels with the same signed packages and
+a complete `latest.json` for each. This allows legacy installs to update to a
+build pointing to OverdogLab. Keep both channels current until the gateway
+download resolver and the installed update base have moved. Verify both updater
+endpoints before marking each future release Latest.
 
 Tauri verifies the embedded public key and the version in the signed package
 before replacing the app. Older releases are not offered. Configuration and
